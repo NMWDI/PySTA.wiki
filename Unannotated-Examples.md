@@ -3,6 +3,10 @@ Water
 
 ```shell
 sta water depths --agency CABQ --location YALE* --out out.csv
+sta water depths --agency CABQ --location YALE* --out foo.json
+sta water depths --agency CABQ --location YALE* --out out.json --last 2
+sta water depths --agency CABQ --location YALE* --out out.csv --last 2
+sta water elevations --agency CABQ --location YALE* --out out.csv --last 2
 ```
 
 Locations
